@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* --- Basic Setup & Fonts --- */
 body {
     font-family: 'Press Start 2P', cursive;
@@ -89,3 +90,96 @@ canvas {
     background-color: #c026d3; /* fuchsia-600 */
     transform: scale(1.05);
 }
+=======
+/* --- Basic Setup & Fonts --- */
+body {
+    font-family: 'Press Start 2P', cursive;
+    background-color: #0a0a0a;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 1rem;
+    overflow: hidden;
+}
+
+/* --- Game Container & Text --- */
+#gameContainer {
+    background-color: #1a1a1a;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.5), 0 0 10px rgba(255, 0, 255, 0.3);
+    border: 2px solid #333;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #eb700c;
+    text-shadow: 0 0 10px #9c0d22, 0 0 20px #d5d214;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+p {
+    color: #00ffff;
+    text-shadow: 0 0 5px #00ffff;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+/* --- Canvas Styling --- */
+canvas {
+    background: #000;
+    display: block;
+    border: 4px solid #fff;
+    box-shadow: 
+        inset 0 0 15px rgba(0, 255, 255, 0.7),
+        0 0 15px rgba(0, 255, 255, 0.7);
+    border-radius: 0.5rem;
+    cursor: none;
+}
+
+/* --- Overlays & Messages --- */
+.message-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-size: 2rem;
+}
+
+#winner-text {
+    font-size: 2.5rem;
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- Button Styling --- */
+#restartButton {
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #d946ef; /* fuchsia-500 */
+    color: white;
+    font-family: 'Press Start 2P', cursive;
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 15px #ff00ff;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#restartButton:hover {
+    background-color: #c026d3; /* fuchsia-600 */
+    transform: scale(1.05);
+}
+>>>>>>> 9099222424328f0979a5713d17ba8f31e0403e45
